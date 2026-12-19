@@ -1,0 +1,9 @@
+version=3.3.6
+date=2026-12-19
+release=https://github.com/tuboshu5418/loom-releases/releases/tag/v3.3.6
+setup=https://github.com/tuboshu5418/loom-releases/releases/download/v3.3.6/Loom-Setup-3.3.6.exe
+portable=https://github.com/tuboshu5418/loom-releases/releases/download/v3.3.6/Loom-Portable-3.3.6.zip
+setup_sha256=587429935c90de07e0ae764f51f79e0f9cb9bfb0fc4975cbadec083b41fd1ae6
+portable_sha256=7b563b7bc44d5a6812dfaf3df1ccbc8eda00112f284484b54eb44e2b772f3ae9
+setup_size=11791692
+portable_size=9850270
