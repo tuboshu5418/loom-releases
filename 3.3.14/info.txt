@@ -1,0 +1,15 @@
+version=3.3.14
+date=2026-12-19
+branch=3.3
+channel=experience
+security_minimum=3.3.12
+release=https://github.com/tuboshu5418/loom-releases/releases/tag/v3.3.14
+setup=https://github.com/tuboshu5418/loom-releases/releases/download/v3.3.14/Loom-Setup-3.3.14.exe
+portable=https://github.com/tuboshu5418/loom-releases/releases/download/v3.3.14/Loom-Portable-3.3.14.zip
+setup_sha256=0cd6d93f52340ffbde7f34d13ba45bffab23a74caf35101fdbb04ecb53befe91
+portable_sha256=c3f0c561907d490cc42b5184f8bd754c3af1544ab8f26cc0898b056a95556d30
+setup_size=88333146
+portable_size=86389911
+setup_default=https://github.com/tuboshu5418/loom-releases/releases/download/v3.3.14/Loom-Setup-3.3.14-Default.exe
+setup_default_sha256=c76cc39ddf984000b0ad5307352689897b6431b8a96d00c068e0a7ef37bac152
+portable_default=https://github.com/tuboshu5418/loom-releases/releases/download/v3.3.14/Loom-Portable-3.3.14-Default.zip
